@@ -23,7 +23,7 @@ C++11, the standard library, g++, Make.
 
 **Git:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/cpp-tic-tac-toe-game.git
+git clone https://github.com/hadimerajx/cpp-tic-tac-toe-game.git
 cd cpp-tic-tac-toe-game
 ```
 
