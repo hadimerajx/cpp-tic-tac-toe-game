@@ -6,3 +6,4 @@ scores.txt
 test_scores.txt
 .vscode/
 .DS_Store
+!download/tictactoe.exe
