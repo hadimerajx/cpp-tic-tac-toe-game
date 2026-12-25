@@ -1,0 +1,8 @@
+tictactoe
+run_tests
+*.exe
+*.o
+scores.txt
+test_scores.txt
+.vscode/
+.DS_Store
