@@ -13,9 +13,9 @@ A beginner-friendly console Tic Tac Toe game written in standard C++11, with a c
 
 ## Play now (Windows, no installation)
 
-1. Open the [latest release](https://github.com/hadimerajx/cpp-tic-tac-toe-game/releases/latest).
-2. Download `tictactoe.exe`.
-3. Double-click it and play.
+1. Open the [download page](https://github.com/hadimerajx/cpp-tic-tac-toe-game/blob/main/download/tictactoe.exe).
+2. Click the **Download raw file** button (the download arrow, top right of the file box).
+3. Double-click `tictactoe.exe` and play.
 
 Windows may show a "protected your PC" warning because the file is not signed. Click **More info**, then **Run anyway**.
 
